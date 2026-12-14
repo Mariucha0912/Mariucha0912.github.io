@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mariucha Rocha — SRE, DevOps &amp; Cloud Operations</title>
+  <meta
+    name="description"
+    content="Portfólio de Engenharia de Confiabilidade (SRE), DevOps, Linux e Automação Multi-Cloud (GCP e AWS) de Mariucha de Paula Rocha."
+  />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mariucha Rocha — SRE, DevOps &amp; Cloud Operations" />
+  <meta
+    property="og:description"
+    content="Automação, observabilidade multi-cloud (GCP/AWS), Linux e confiabilidade para ambientes SaaS em produção."
+  />
+  <meta property="og:url" content="https://mariucha0912.github.io/" />
+
+  <!-- Favicon inline SVG (zero external dependency) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Cpath d='M16 44V20h5.5l6.5 14.5L34.5 20H40v24h-4.8V28.8L29.6 41h-3.2l-5.6-12.2V44H16zm28 0V20h9.2c4.4 0 7.2 2.4 7.2 6.4 0 2.9-1.5 5-4.1 5.9L61 44h-5.3l-4.2-10.7H48.8V44H44zm4.8-14.5h4c1.9 0 3-.9 3-2.6s-1.1-2.6-3-2.6h-4v5.2z' fill='%2310b981'/%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Prevent theme flash before CSS paint -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("mr_theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", savedTheme);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Mariucha Rocha — Início">
+        <span class="brand-mark" aria-hidden="true">MR</span>
+        <span class="brand-text">
+          <span class="brand-name">mariucha.rocha</span>
+          <span class="brand-sub">sre / devops</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#projects" data-i18n="nav.projects">Projetos</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#experience" data-i18n="nav.experience">Trajetória</a>
+        <a href="#certifications" data-i18n="nav.certifications">Certificações</a>
+        <a href="#contact" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="control-btn mono"
+          id="lang-toggle"
+          aria-label="Switch language"
+        >
+          EN
+        </button>
+
+        <button
+          type="button"
+          class="control-btn icon-btn"
+          id="theme-toggle"
+          aria-label="Alternar tema"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="control-btn icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Abrir menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status"></span>
+          </div>
+
+          <p class="hero-role mono" id="hero-role"></p>
+          <h1 class="hero-name" id="hero-name"></h1>
+          <p class="hero-headline" id="hero-headline"></p>
+          <p class="hero-summary" id="hero-summary"></p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" id="cta-projects"></a>
+            <a class="btn btn-secondary" href="#contact" id="cta-contact"></a>
+            <a
+              class="btn btn-ghost hidden"
+              id="cta-cv"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+            ></a>
+          </div>
+
+          <div class="hero-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span id="hero-location"></span>
+            </span>
+            <a class="meta-link" id="hero-github-link" href="https://github.com/Mariucha0912" target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+            <a class="meta-link" id="hero-linkedin-link" href="https://www.linkedin.com/in/mariucha-rocha-937b3b8b" target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Foto de perfil e resumo técnico">
+          <div class="profile-card">
+            <div class="avatar-wrap" id="avatar-wrap">
+              <img
+                id="profile-photo"
+                src="assets/img/profile.jpg"
+                alt="Ilustração de perfil de Mariucha de Paula Rocha com stack Cloud e Linux"
+                width="960"
+                height="640"
+                loading="eager"
+              />
+              <div class="avatar-fallback" id="avatar-fallback" aria-hidden="true">MR</div>
+            </div>
+
+            <div class="terminal-box">
+              <div class="terminal-header">
+                <span class="term-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </span>
+                <span class="term-title mono" id="terminal-title"></span>
+              </div>
+              <div class="terminal-body mono" id="terminal-lines"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Metrics strip -->
+    <section class="metrics-section" aria-label="Principais métricas">
+      <div class="container">
+        <div class="metrics-grid" id="metrics-grid"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono" id="projects-eyebrow"></p>
+          <h2 class="section-title" id="projects-title"></h2>
+          <p class="section-subtitle" id="projects-subtitle"></p>
+        </div>
+
+        <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filtrar projetos"></div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+
+        <div class="ip-notice">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <p id="projects-ip-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono" id="stack-eyebrow"></p>
+          <h2 class="section-title" id="stack-title"></h2>
+          <p class="section-subtitle" id="stack-subtitle"></p>
+        </div>
+
+        <div class="stack-grid" id="stack-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono" id="exp-eyebrow"></p>
+          <h2 class="section-title" id="exp-title"></h2>
+          <p class="section-subtitle" id="exp-subtitle"></p>
+        </div>
+
+        <div class="timeline" id="experience-timeline"></div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow mono" id="certs-eyebrow"></p>
+          <h2 class="section-title" id="certs-title"></h2>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-column">
+            <h3 class="cert-col-title">
+              <span class="cert-dot done" aria-hidden="true"></span>
+              <span id="certs-completed-title"></span>
+            </h3>
+            <ul class="cert-list" id="certs-completed-list"></ul>
+          </div>
+
+          <div class="cert-column">
+            <h3 class="cert-col-title">
+              <span class="cert-dot active" aria-hidden="true"></span>
+              <span id="certs-inprogress-title"></span>
+            </h3>
+            <ul class="cert-list" id="certs-inprogress-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <p class="eyebrow mono" id="contact-eyebrow"></p>
+          <h2 class="section-title" id="contact-title"></h2>
+          <p class="section-subtitle" id="contact-subtitle"></p>
+
+          <div class="contact-actions">
+            <button type="button" class="btn btn-primary" id="copy-email-btn">
+              <span id="copy-email-label"></span>
+            </button>
+            <a class="btn btn-secondary" id="contact-linkedin" href="https://www.linkedin.com/in/mariucha-rocha-937b3b8b" target="_blank" rel="noopener noreferrer"></a>
+            <a class="btn btn-ghost" id="contact-github" href="https://github.com/Mariucha0912/cloud-sre-automation-portfolio" target="_blank" rel="noopener noreferrer"></a>
+          </div>
+
+          <p class="contact-email mono" id="contact-email-display"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-rights"></p>
+      <p class="mono footer-built" id="footer-built"></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
