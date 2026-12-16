@@ -328,6 +328,9 @@ img {
   font-size: 0.96rem;
   color: var(--text-secondary);
   max-width: 62ch;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .hero-actions {
@@ -580,7 +583,7 @@ img {
 }
 
 .section-head {
-  max-width: 720px;
+  max-width: 100%;
   margin-bottom: 34px;
 }
 
@@ -605,6 +608,9 @@ img {
   margin: 0;
   font-size: 0.96rem;
   color: var(--text-secondary);
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 /* ============================================================================
@@ -704,6 +710,9 @@ img {
 
 .project-details p {
   margin: 0;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .project-details strong {
@@ -766,6 +775,9 @@ img {
 
 .ip-notice p {
   margin: 0;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 /* ============================================================================
@@ -894,6 +906,9 @@ img {
   gap: 6px;
   font-size: 0.9rem;
   color: var(--text-secondary);
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 /* ============================================================================
@@ -968,6 +983,8 @@ img {
 .contact-card .section-subtitle {
   max-width: 60ch;
   margin: 0 auto 24px;
+  text-align: center;
+  hyphens: none;
 }
 
 .contact-actions {
